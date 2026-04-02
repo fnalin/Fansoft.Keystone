@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Fansoft.Keystone.Api/Fansoft.Keystone.Api.csproj" />
+  <Project Path="Fansoft.Keystone.Web/Fansoft.Keystone.Web.csproj" />
+</Solution>
